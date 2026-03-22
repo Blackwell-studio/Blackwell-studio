@@ -1,16 +1,18 @@
-## Hi there 👋
+# ⚡ Blackwell Studio
 
-<!--
-**Blackwell-studio/Blackwell-studio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Custom Web Design & AI Automations for B2B**
 
-Here are some ideas to get you started:
+We build digital infrastructure that actually works for your business. Instead of relying on slow, standard templates like WordPress, we hand-code fast, reliable websites and software from the ground up. We also help teams save hours of manual work by automating repetitive tasks with smart AI integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
+- **Backend & DB:** Python, Node.js, Supabase, PostgreSQL
+- **AI & Automation:** OpenAI API, Custom Workflows
+
+### 🚀 What we do
+1. **High-Performance Web Design:** 100% custom code. No page builders. Zero-latency load times.
+2. **AI Automations:** Connecting existing CRMs and automating manual data entry.
+3. **Custom Software:** Dashboards and internal tools tailored to your operations.
+
+---
+📫 **Work with us:** [blackwell-studio.com](https://blackwell-studio.com) | info@blackwell-studio.com
